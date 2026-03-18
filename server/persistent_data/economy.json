@@ -1,0 +1,391 @@
+{
+  "1448481240381522031": {
+    "balance": 0,
+    "inventory": [],
+    "marketListings": [],
+    "receivedMilestones": {},
+    "cooldowns": {},
+    "pocket": [],
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0,
+    "credits": 0,
+    "level": 1,
+    "xp": 45,
+    "infLevels": false,
+    "infCredits": false
+  },
+  "1355319107502866644": {
+    "balance": 1e+23,
+    "inventory": [
+      {
+        "title": "♡admin♡",
+        "quantity": 6,
+        "description": "gl getting this 🙂"
+      },
+      {
+        "title": "💳VIP💳",
+        "quantity": 1,
+        "description": "makes u feel special inside :3"
+      }
+    ],
+    "marketListings": [
+      {
+        "title": "add-a-bot-cmd",
+        "price": 1000000000,
+        "description": "add a bot command, must be reasonable, can be negotiated w me.",
+        "quantity": 10,
+        "seller": "liski329",
+        "locked": true
+      }
+    ],
+    "xp": 0,
+    "level": null,
+    "infLevels": true,
+    "isInfinite": true,
+    "cooldowns": {
+      "$work": 1767345156460,
+      "$poker": 1767345196965,
+      "$gangbang": 1767345257967
+    },
+    "infCredits": true,
+    "pocket": [],
+    "dailyStreak": 1,
+    "maxDailyStreak": 4,
+    "lastDailyClaim": 1770263331077,
+    "autoClaim": true,
+    "duelStats": {
+      "wins": 3,
+      "draws": 5,
+      "perfectDraws": 0,
+      "streak": 2,
+      "bestStreak": 2
+    },
+    "partner": null,
+    "married": false,
+    "receivedMilestones": {
+      "15": true,
+      "30": true,
+      "45": true,
+      "60": true,
+      "75": true,
+      "90": true,
+      "105": true,
+      "120": true
+    },
+    "credits": 0
+  },
+  "1442360505556795457": {
+    "balance": 7786572875,
+    "inventory": [
+      {
+        "title": "premium",
+        "quantity": 101,
+        "description": "buy premium"
+      }
+    ],
+    "marketListings": [
+      {
+        "title": "🛡silver🛡",
+        "price": 100000,
+        "description": "keep going, you got this ‼️",
+        "quantity": 999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "⚒️bronze🛠",
+        "price": 50000,
+        "description": "the beginning of a new life, keep going ‼️",
+        "quantity": 999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "♡admin♡",
+        "price": 1e+21,
+        "description": "gl getting this one 💔",
+        "quantity": 4,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "💔2025-was-horrible💔",
+        "price": 10000,
+        "description": "Achievement unlocked: \"2025 was annoying as hell\"",
+        "quantity": 99999998,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "💳VIP💳",
+        "price": 777000000,
+        "description": "makes u feel special inside :3",
+        "quantity": 998,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "💎Premium💎",
+        "price": 500000,
+        "description": "makes you feel shiny, keep up the good work ‼️",
+        "quantity": 999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "🪙golden🪙",
+        "price": 333000,
+        "description": "makes you feel golden, keep it up ‼️",
+        "quantity": 999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "⭐2026-is-peaceful⭐",
+        "price": 100000000,
+        "description": "Achievement unlocked: the new world peace of ⭐2026⭐",
+        "quantity": 999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "🔥Generation-of-2011-peak-common-sense🔥",
+        "price": 10000,
+        "description": "Achievement unlocked: learning what true common sense really is..",
+        "quantity": 99999999,
+        "seller": ".kai._5"
+      },
+      {
+        "title": "‼️Top",
+        "quantity": 49,
+        "price": 50,
+        "description": "10k 🔥part of the 50🔥",
+        "seller": ".kai._5"
+      }
+    ],
+    "xp": 0,
+    "level": null,
+    "infLevels": true,
+    "isInfinite": true,
+    "cooldowns": {
+      "$poker": 1767345250485,
+      "$work": 1767345256217,
+      "$vlog": 1767345262917,
+      "$art": 1767345268870,
+      "$draw": 1767345284164,
+      "$blackjack": 1767345292102,
+      "$gangbang": 1767345357844,
+      "$mug": 1767345364372,
+      "$robbery": 1767345383827,
+      "$tax-fraud": 1767360138437,
+      "$karen": 1767345411726,
+      "$hostage-case": 1767345434563,
+      "$heist": 1767345454476,
+      "$drugdeal": 1767345519292
+    },
+    "infCredits": true,
+    "pocket": [
+      {
+        "title": "💳VIP💳",
+        "quantity": 1,
+        "description": "makes you feel special :3"
+      },
+      {
+        "title": "💎Premium💎",
+        "quantity": 1,
+        "description": "your on a great start ‼️"
+      },
+      {
+        "title": "🪙golden🪙",
+        "quantity": 1,
+        "description": "your getting there ‼️"
+      },
+      {
+        "title": "🛡silver🛡",
+        "quantity": 1,
+        "description": "keep going, you got this ‼️"
+      },
+      {
+        "title": "⚒️bronze🛠",
+        "quantity": 1,
+        "description": "the beginning of a new life, keep going ‼️"
+      },
+      {
+        "title": "💔2025-was-horrible💔",
+        "quantity": 1,
+        "description": "Achievement unlocked: \"2025 was annoying as hell\""
+      },
+      {
+        "title": "⭐2026-is-peaceful⭐",
+        "quantity": 1,
+        "description": "Achievement unlocked: the new world peace of ⭐2026⭐"
+      },
+      {
+        "title": "🔥Generation-of-2011-peak-common-sense🔥",
+        "quantity": 1,
+        "description": "Achievement unlocked: learning what true common sense really is.."
+      },
+      {
+        "title": "‼️Top",
+        "quantity": 1,
+        "description": "10k 🔥part of the 50🔥"
+      }
+    ],
+    "dailyStreak": 1,
+    "maxDailyStreak": 4,
+    "lastDailyClaim": 1770263331077,
+    "autoClaim": true,
+    "duelStats": {
+      "wins": 0,
+      "draws": 1,
+      "perfectDraws": 0,
+      "streak": 0,
+      "bestStreak": 0
+    },
+    "receivedMilestones": {
+      "15": true,
+      "30": true,
+      "45": true,
+      "60": true,
+      "75": true,
+      "90": true,
+      "105": true,
+      "120": true
+    }
+  },
+  "1451810014963437711": {
+    "balance": 1000000101751,
+    "inventory": [],
+    "marketListings": [],
+    "xp": 0,
+    "level": null,
+    "infLevels": true,
+    "cooldowns": {},
+    "pocket": [],
+    "dailyStreak": 1,
+    "maxDailyStreak": 4,
+    "lastDailyClaim": 1770263331077,
+    "autoClaim": true,
+    "credits": 16500
+  },
+  "1163672437838323792": {
+    "balance": 0,
+    "inventory": [],
+    "marketListings": [],
+    "xp": 25,
+    "level": 1,
+    "infLevels": false
+  },
+  "1218682999927734274": {
+    "balance": 254625,
+    "inventory": [],
+    "marketListings": [],
+    "xp": 0,
+    "level": null,
+    "infLevels": true,
+    "isInfinite": true,
+    "cooldowns": {
+      "$work": 1767345192671,
+      "$blackjack": 1767350585475,
+      "$poker": 1767350578480,
+      "$gangbang": 1767350544486,
+      "$heist": 1767350553816,
+      "$mug": 1767345364377,
+      "$robbery": 1767345388736,
+      "$karen": 1767345410240,
+      "$tax-fraud": 1767349051971,
+      "$vlog": 1767345554357,
+      "$drugdeal": 1767345612542,
+      "$hostage-case": 1767345662163,
+      "$hack": 1767350562395
+    },
+    "pocket": [],
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0
+  },
+  "1347631982976438355": {
+    "balance": 3010000,
+    "inventory": [],
+    "marketListings": [],
+    "pocket": [],
+    "xp": 110,
+    "level": 4,
+    "infLevels": false,
+    "cooldowns": {},
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0,
+    "infCredits": false,
+    "duelStats": {
+      "wins": 1,
+      "draws": 0,
+      "perfectDraws": 0,
+      "streak": 1,
+      "bestStreak": 1
+    },
+    "receivedMilestones": {},
+    "credits": 0
+  },
+  "484134011531427851": {
+    "balance": 9515500,
+    "inventory": [],
+    "marketListings": [],
+    "pocket": [],
+    "xp": 345,
+    "level": 15,
+    "infLevels": false,
+    "cooldowns": {},
+    "dailyStreak": 1,
+    "maxDailyStreak": 1,
+    "lastDailyClaim": 1768187729161,
+    "infCredits": false,
+    "duelStats": {
+      "wins": 4,
+      "draws": 4,
+      "perfectDraws": 0,
+      "streak": 1,
+      "bestStreak": 2
+    },
+    "receivedMilestones": {
+      "15": true
+    },
+    "credits": 0
+  },
+  "1437605602611302432": {
+    "balance": null,
+    "inventory": [],
+    "marketListings": [],
+    "pocket": [],
+    "xp": 10,
+    "level": 1,
+    "infLevels": false,
+    "infCredits": true,
+    "cooldowns": {},
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0,
+    "partner": null,
+    "married": false,
+    "receivedMilestones": {}
+  },
+  "1355038358740402257": {
+    "credits": 0,
+    "level": 1,
+    "xp": 45,
+    "infLevels": false,
+    "infCredits": false,
+    "cooldowns": {},
+    "pocket": [],
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0,
+    "receivedMilestones": {}
+  },
+  "1040781558115729489": {
+    "credits": 0,
+    "level": 1,
+    "xp": 75,
+    "infLevels": false,
+    "infCredits": false,
+    "cooldowns": {},
+    "pocket": [],
+    "dailyStreak": 0,
+    "maxDailyStreak": 0,
+    "lastDailyClaim": 0,
+    "receivedMilestones": {}
+  }
+}

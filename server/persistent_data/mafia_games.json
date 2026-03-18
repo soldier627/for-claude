@@ -1,0 +1,472 @@
+{
+  "1768206350297": {
+    "id": "1768206350297",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000,
+    "players": [
+      "1355319107502866644"
+    ],
+    "started": false,
+    "messageId": "1460188010392850535",
+    "createdAt": 1768206350297
+  },
+  "1768206598203": {
+    "id": "1768206598203",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000,
+    "players": [
+      "1355319107502866644"
+    ],
+    "started": false,
+    "messageId": "1460189050160939203",
+    "createdAt": 1768206598203
+  },
+  "1768209021833": {
+    "id": "1768209021833",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 200000,
+    "players": [
+      "1355319107502866644"
+    ],
+    "started": false,
+    "messageId": "1460199215585165537",
+    "createdAt": 1768209021833
+  },
+  "1768240552883": {
+    "id": "1768240552883",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000,
+    "players": [
+      "1355319107502866644",
+      "1218682999927734274",
+      "1437605602611302432"
+    ],
+    "started": true,
+    "messageId": "1460331470286618789",
+    "createdAt": 1768240552883,
+    "roles": {
+      "1437605602611302432": {
+        "role": "Evil Desert Centipede",
+        "team": "Evil"
+      },
+      "1218682999927734274": {
+        "role": "Sponge",
+        "team": "Good"
+      },
+      "1355319107502866644": {
+        "role": "Bee",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": true,
+      "1218682999927734274": true,
+      "1437605602611302432": false
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1437605602611302432"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768241127374": {
+    "id": "1768241127374",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000000,
+    "players": [
+      "1355319107502866644",
+      "1437605602611302432"
+    ],
+    "started": false,
+    "messageId": "1460333880723902536",
+    "createdAt": 1768241127374
+  },
+  "1768244712225": {
+    "id": "1768244712225",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000,
+    "players": [
+      "1355319107502866644",
+      "484134011531427851"
+    ],
+    "started": false,
+    "messageId": "1460348914309005424",
+    "createdAt": 1768244712226
+  },
+  "1768262092178": {
+    "id": "1768262092178",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 1000000,
+    "players": [
+      "1355319107502866644",
+      "1347631982976438355",
+      "1442360505556795457"
+    ],
+    "started": true,
+    "messageId": "1460421810729259028",
+    "createdAt": 1768262092178,
+    "roles": {
+      "1355319107502866644": {
+        "role": "Locust",
+        "team": "Evil"
+      },
+      "1347631982976438355": {
+        "role": "Shiny Ladybug",
+        "team": "Good"
+      },
+      "1442360505556795457": {
+        "role": "Centipede",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": true,
+      "1347631982976438355": true,
+      "1442360505556795457": false
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1442360505556795457"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768262511589": {
+    "id": "1768262511589",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 100000000,
+    "players": [
+      "1355319107502866644",
+      "1347631982976438355",
+      "1442360505556795457"
+    ],
+    "started": true,
+    "messageId": "1460423570051170314",
+    "createdAt": 1768262511589,
+    "roles": {
+      "1355319107502866644": {
+        "role": "Dandelion",
+        "team": "Evil"
+      },
+      "1347631982976438355": {
+        "role": "Shiny Ladybug",
+        "team": "Good"
+      },
+      "1442360505556795457": {
+        "role": "Hornet",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": true,
+      "1347631982976438355": false,
+      "1442360505556795457": true
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1347631982976438355"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768264293156": {
+    "id": "1768264293156",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1442360505556795457",
+    "amount": 1000000,
+    "players": [
+      "1442360505556795457",
+      "1355319107502866644",
+      "484134011531427851"
+    ],
+    "started": true,
+    "messageId": "1460431044338516041",
+    "createdAt": 1768264293156,
+    "roles": {
+      "1442360505556795457": {
+        "role": "Shiny Plastic",
+        "team": "Evil"
+      },
+      "1355319107502866644": {
+        "role": "Bee",
+        "team": "Good"
+      },
+      "484134011531427851": {
+        "role": "Plastic",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1442360505556795457": true,
+      "1355319107502866644": false,
+      "484134011531427851": true
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1355319107502866644"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768264637324": {
+    "id": "1768264637324",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1442360505556795457",
+    "amount": 5000000,
+    "players": [
+      "1442360505556795457",
+      "1437605602611302432"
+    ],
+    "started": false,
+    "messageId": "1460432486843814120",
+    "createdAt": 1768264637324
+  },
+  "1768264997877": {
+    "id": "1768264997877",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 67000000,
+    "players": [
+      "1355319107502866644",
+      "1442360505556795457",
+      "1437605602611302432"
+    ],
+    "started": true,
+    "messageId": "1460433998982549504",
+    "createdAt": 1768264997877,
+    "roles": {
+      "1437605602611302432": {
+        "role": "Evil Centipede",
+        "team": "Evil"
+      },
+      "1355319107502866644": {
+        "role": "Soldier Ant",
+        "team": "Good"
+      },
+      "1442360505556795457": {
+        "role": "Centipede",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": false,
+      "1442360505556795457": true,
+      "1437605602611302432": false
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1355319107502866644"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768344515597": {
+    "id": "1768344515597",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 567000000,
+    "players": [
+      "1355319107502866644",
+      "1347631982976438355",
+      "1442360505556795457"
+    ],
+    "started": true,
+    "messageId": "1460767524302884989",
+    "createdAt": 1768344515597,
+    "roles": {
+      "1442360505556795457": {
+        "role": "Dandelion",
+        "team": "Evil"
+      },
+      "1347631982976438355": {
+        "role": "Shiny Ladybug",
+        "team": "Good"
+      },
+      "1355319107502866644": {
+        "role": "Ladybug",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": true,
+      "1347631982976438355": false,
+      "1442360505556795457": true
+    },
+    "phase": "night",
+    "round": 1,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1347631982976438355"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "finished": true
+  },
+  "1768347130311": {
+    "id": "1768347130311",
+    "guildId": "1422693384648134668",
+    "channelId": "1446632315248709673",
+    "creator": "1355319107502866644",
+    "amount": 10000,
+    "players": [
+      "1355319107502866644",
+      "1437605602611302432",
+      "1347631982976438355",
+      "484134011531427851",
+      "1442360505556795457"
+    ],
+    "started": true,
+    "messageId": "1460778491103674421",
+    "createdAt": 1768347130311,
+    "roles": {
+      "484134011531427851": {
+        "role": "Dark Ladybug",
+        "team": "Evil"
+      },
+      "1347631982976438355": {
+        "role": "Shiny Ladybug",
+        "team": "Good"
+      },
+      "1437605602611302432": {
+        "role": "Ladybug",
+        "team": "Good"
+      },
+      "1442360505556795457": {
+        "role": "Spider",
+        "team": "Good"
+      },
+      "1355319107502866644": {
+        "role": "Shell",
+        "team": "Good"
+      }
+    },
+    "alive": {
+      "1355319107502866644": false,
+      "1437605602611302432": false,
+      "1347631982976438355": false,
+      "484134011531427851": true,
+      "1442360505556795457": false
+    },
+    "phase": "night",
+    "round": 2,
+    "preNight": {},
+    "protections": {},
+    "redirectTo": {},
+    "links": [],
+    "muted": {},
+    "oneTimeUsed": {},
+    "nightActions": [
+      {
+        "actor": "EvilVote",
+        "role": "Evil",
+        "type": "kill",
+        "target": "1355319107502866644"
+      }
+    ],
+    "nightVotes": {},
+    "negated": {},
+    "dayVotes": {
+      "1355319107502866644": "1347631982976438355",
+      "1442360505556795457": "1355319107502866644",
+      "484134011531427851": "1347631982976438355",
+      "1347631982976438355": "1355319107502866644"
+    },
+    "finished": true
+  }
+}
